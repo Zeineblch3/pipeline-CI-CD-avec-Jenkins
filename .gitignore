@@ -22,6 +22,7 @@ hs_err_pid*
 !.env.example
 *.pem
 *.key
+JENKINS/.env.jenkins
 
 # Logs
 *.log
